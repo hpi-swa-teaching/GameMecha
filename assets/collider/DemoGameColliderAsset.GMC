@@ -12,8 +12,8 @@ GMCompositeCollider {
 			#rotation : 0,
 			#scaleFactor : 1,
 			#center : Point [ 0, 0 ],
-			#width : 78,
-			#height : 78
+			#width : 50,
+			#height : 50
 		}
 	]
 }
