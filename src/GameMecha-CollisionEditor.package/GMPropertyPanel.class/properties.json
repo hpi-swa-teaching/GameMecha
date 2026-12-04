@@ -11,7 +11,8 @@
 		"yPosInputField",
 		"xSizeInputField",
 		"ySizeInputField",
-		"rotationInputField" ],
+		"rotationInputField",
+		"actualMorph" ],
 	"name" : "GMPropertyPanel",
 	"pools" : [
 		 ],
