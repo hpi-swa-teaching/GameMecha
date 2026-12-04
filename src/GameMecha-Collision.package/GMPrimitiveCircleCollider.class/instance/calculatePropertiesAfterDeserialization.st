@@ -2,4 +2,4 @@ deserialization
 calculatePropertiesAfterDeserialization
 
 	super calculatePropertiesAfterDeserialization.
-	self radius: self radius * Display relativeUiScaleFactor
+	self radius: self radius * RealEstateAgent scaleFactor
