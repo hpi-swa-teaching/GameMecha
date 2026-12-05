@@ -1,6 +1,6 @@
 event handling
 updateFrom: aMorph
-
+	
 	aMorph isNil ifTrue: [
 		self xPosInputField contents: ''.
 		self yPosInputField contents: ''.
@@ -9,8 +9,11 @@ updateFrom: aMorph
 		self rotationInputField contents: ''.
 		^ self].
 	
-	self xPosInputField contents: aMorph center x printString.
-	self yPosInputField contents: aMorph center y printString.
-	self xSizeInputField contents: aMorph content width printString.
-	self ySizeInputField contents: aMorph content height printString.
-	self rotationInputField contents: aMorph rotation radiansToDegrees ceiling printString
+	self actualMorph: aMorph.
+	self xPosInputField contents: (self actualMorph center x / RealEstateAgent scaleFactor) rounded printString.
+	self yPosInputField contents: (self actualMorph center y / RealEstateAgent scaleFactor) rounded printString.
+	self xSizeInputField contents: (self actualMorph content width / RealEstateAgent scaleFactor) rounded printString.
+	self ySizeInputField contents: (self actualMorph content height / RealEstateAgent scaleFactor) rounded printString.
+	self rotationInputField contents: self actualMorph rotation radiansToDegrees ceiling printString.
+	
+	

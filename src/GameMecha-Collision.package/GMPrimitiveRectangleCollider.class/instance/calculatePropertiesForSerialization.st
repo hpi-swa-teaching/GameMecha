@@ -2,5 +2,5 @@ serialization
 calculatePropertiesForSerialization
 
 	super calculatePropertiesForSerialization.
-	self width: self width / Display relativeUiScaleFactor.
-	self height: self height / Display relativeUiScaleFactor
+	self width: self width / RealEstateAgent scaleFactor.
+	self height: self height / RealEstateAgent scaleFactor

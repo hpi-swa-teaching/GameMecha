@@ -11,6 +11,10 @@ initialize
 		listCentering: #topLeft;
 		cellPositioning: #topLeft;
 		layoutPolicy: TableLayout new;
+		actualMorph: (GMResizeContainer new
+			center: 0 @ 0;
+			content: (Morph new extent: 0 @ 0);
+			yourself);
 		color: Color transparent.
 	self initializeInputFields.
 	self initializePanel
